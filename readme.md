@@ -59,11 +59,11 @@ Missing values created due to lagging were removed before training.
 
 ## Models Implemented
 
-### 1️⃣ Baseline Model
+### Baseline Model
 - Uses Lag-1 sales as predictor
 - Acts as naive forecasting benchmark
 
-### 2️⃣ XGBoost Model
+### XGBoost Model
 - Gradient boosting model
 - Captures nonlinear relationships
 - Learns temporal seasonality patterns
